@@ -6,7 +6,7 @@
 
 INCANTO64 combines classic three-voice SID synthesis with a threshold-based A/B musical morphing engine, sequencing, instrument design, automation and synthesized speech.
 
-**Version 4.0 — Public Alpha 1 — R164**
+**Version 4.0 — Public Alpha 1 — R165**
 
 ## Musical morphing
 
@@ -31,7 +31,7 @@ VOX instruments synthesize words and syllables using the SID. Edit text, auditio
 
 ## Sound library
 
-360 instruments in 15 banks of 24 patches, now with English filenames.
+360 instruments in 15 banks of 24 patches, with English bank filenames and English names for all 360 factory instruments. VOX speech patches use English text.
 
 | File | Category |
 |---|---|
